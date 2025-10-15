@@ -1,0 +1,16 @@
+Order Request - Regional Distributors
+
+Order Number: RD-240815-A
+
+We need the following items by August 22, 2024:
+
+Product Name: Industrial Pump Model X200
+Quantity Needed: 3 units
+Expected Price: $850 per unit
+
+Product Name: Filter Cartridge Set
+Quantity Needed: 12 sets
+Expected Price: $45 per set
+
+Please note: This is for our Phoenix warehouse.
+Delivery must be completed before 3 PM.
