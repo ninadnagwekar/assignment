@@ -1,0 +1,16 @@
+{
+  "Order_Info": {
+    "Order#": "GM-2024-3301",
+    "Client_Name": "Global Manufacturing Inc",
+    "Order_Created": "2024/03/18",
+    "Needed_By": "2024-03-25"
+  },
+  "Line_Items": [
+    { "SKU": "SKU-111", "Item_Desc": "Alloy Rod", "Order_Qty": 120, "Price_Each": 3.5 },
+    { "SKU": "SKU-222", "Item_Desc": "Bearing Set", "Order_Qty": 45, "Price_Each": 9.75 }
+  ],
+  "Notes": {
+    "Special_Requirements": "Deliver on pallets",
+    "Delivery_Instructions": "Dock 3"
+  }
+}

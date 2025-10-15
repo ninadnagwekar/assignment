@@ -1,0 +1,32 @@
+{
+  "order": {
+    "order_id": "SCP-2024-0445",
+    "client_name": "Supply Chain Partners",
+    "order_date": "2024-03-20",
+    "delivery_date": "2024-03-27",
+    "items": [
+      {
+        "product_code": "SKU-7789",
+        "description": "Heavy Duty Clamp",
+        "quantity": 100,
+        "unit_price": 12.5,
+        "total_price": 1250
+      },
+      {
+        "product_code": "SKU-3421",
+        "description": "Mounting Bracket",
+        "quantity": 75,
+        "unit_price": 8.25,
+        "total_price": 618.75
+      }
+    ],
+    "order_total": 1868.75,
+    "currency": "USD",
+    "special_instructions": "Standard shipping",
+    "confidence_score": 1
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

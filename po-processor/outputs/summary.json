@@ -1,0 +1,20 @@
+[
+  {
+    "name": "TechCorp Solutions (PDF-like text)",
+    "output": "/workspace/po-processor/outputs/techcorp.json",
+    "ok": true,
+    "errors": []
+  },
+  {
+    "name": "Global Manufacturing Inc (Excel-like JSON)",
+    "output": "/workspace/po-processor/outputs/global_mfg.json",
+    "ok": true,
+    "errors": []
+  },
+  {
+    "name": "Supply Chain Partners (CSV)",
+    "output": "/workspace/po-processor/outputs/supply_chain.json",
+    "ok": true,
+    "errors": []
+  }
+]
