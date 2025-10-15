@@ -1,0 +1,32 @@
+{
+  "Order_Info": {
+    "Order#": "GMI-2024-0892",
+    "Client_Name": "Global Manufacturing Inc",
+    "Order_Created": "2024-03-18",
+    "Needed_By": "2024-03-25"
+  },
+  "Line_Items": [
+    {
+      "SKU": "SKU-4521",
+      "Item_Desc": "Industrial Bearing Assembly",
+      "Order_Qty": "100",
+      "Price_Each": "15.75"
+    },
+    {
+      "SKU": "SKU-4522",
+      "Item_Desc": "Hydraulic Seal Kit",
+      "Order_Qty": "50",
+      "Price_Each": "28.50"
+    },
+    {
+      "SKU": "SKU-4523",
+      "Item_Desc": "Motor Mount Bracket",
+      "Order_Qty": "75",
+      "Price_Each": "12.25"
+    }
+  ],
+  "Notes": {
+    "Special_Requirements": "Quality inspection required",
+    "Delivery_Instructions": "Deliver to warehouse loading dock B"
+  }
+}

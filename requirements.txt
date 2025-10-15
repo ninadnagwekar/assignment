@@ -1,0 +1,24 @@
+# Core Dependencies
+python-dateutil==2.8.2
+jsonschema==4.19.0
+
+# Document Processing
+PyPDF2==3.0.1
+pdfplumber==0.10.2
+python-docx==0.8.11
+openpyxl==3.1.2
+pandas==2.1.0
+
+# AI/ML Components (for production)
+# openai==1.3.0  # For GPT-4 based extraction
+# anthropic==0.7.0  # For Claude-based extraction
+# transformers==4.35.0  # For local models
+# pytesseract==0.3.10  # For OCR
+
+# Testing
+pytest==7.4.2
+pytest-cov==4.1.0
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.4.2
