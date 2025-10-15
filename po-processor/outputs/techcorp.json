@@ -1,0 +1,32 @@
+{
+  "order": {
+    "order_id": "PO-2024-1247",
+    "client_name": "TechCorp Solutions",
+    "order_date": "2024-03-15",
+    "delivery_date": "2024-03-22",
+    "items": [
+      {
+        "product_code": "TC-001",
+        "description": "Widget Pro",
+        "quantity": 50,
+        "unit_price": 25,
+        "total_price": 1250
+      },
+      {
+        "product_code": "TC-002",
+        "description": "Gadget Max",
+        "quantity": 25,
+        "unit_price": 45,
+        "total_price": 1125
+      }
+    ],
+    "order_total": 2375,
+    "currency": "USD",
+    "special_instructions": "Rush delivery required",
+    "confidence_score": 1
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "order": {
+    "order_id": "GM-2024-3301",
+    "client_name": "Global Manufacturing Inc",
+    "order_date": "2024-03-18",
+    "delivery_date": "2024-03-25",
+    "items": [
+      {
+        "product_code": "SKU-111",
+        "description": "Alloy Rod",
+        "quantity": 120,
+        "unit_price": 3.5,
+        "total_price": 420
+      },
+      {
+        "product_code": "SKU-222",
+        "description": "Bearing Set",
+        "quantity": 45,
+        "unit_price": 9.75,
+        "total_price": 438.75
+      }
+    ],
+    "order_total": 858.75,
+    "currency": "USD",
+    "special_instructions": "Deliver on pallets; Dock 3",
+    "confidence_score": 1
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

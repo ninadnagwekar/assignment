@@ -1,0 +1,9 @@
+PURCHASE ORDER #PO-2024-1247
+TechCorp Solutions
+Date: March 15, 2024
+Delivery Required: March 22, 2024
+Item Code | Description | Qty | Unit Price | Total
+TC-001 | Widget Pro | 50 | $25.00 | $1,250.00
+TC-002 | Gadget Max | 25 | $45.00 | $1,125.00
+TOTAL: $2,375.00
+Special Notes: Rush delivery required
